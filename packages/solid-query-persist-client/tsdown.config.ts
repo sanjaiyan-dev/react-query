@@ -1,9 +1,9 @@
-import { defineConfig } from 'tsup'
-import { generateTsupOptions, parsePresetOptions } from 'tsup-preset-solid'
+import { defineConfig } from 'tsdown'
+import { generateTsupOptions, parsePresetOptions } from 'tsdown-preset-solid'
 
 const preset_options = {
   entries: {
-    entry: 'src/index.tsx',
+    entry: 'src/index.ts',
     dev_entry: true,
   },
   cjs: true,

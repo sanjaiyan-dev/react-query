@@ -5,7 +5,7 @@ import { esbuildPluginFilePathExtensions } from 'esbuild-plugin-file-path-extens
 /**
  * @param {Object} opts - Options for building configurations.
  * @param {string[]} opts.entry - The entry array.
- * @returns {import('tsup').Options}
+ * @returns {import('tsdown').InlineConfig}
  */
 export function modernConfig(opts) {
   return {
@@ -23,7 +23,7 @@ export function modernConfig(opts) {
 /**
  * @param {Object} opts - Options for building configurations.
  * @param {string[]} opts.entry - The entry array.
- * @returns {import('tsup').Options}
+ * @returns {import('tsdown').InlineConfig}
  */
 export function legacyConfig(opts) {
   return {
