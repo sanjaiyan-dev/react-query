@@ -4,7 +4,11 @@ import react from '@vitejs/plugin-react'
 import packageJson from './package.json'
 
 export default defineConfig({
-  plugins: [react()],
+  plugins: [react({
+    babel: {
+      plugins: [['babel-plugin-react-compiler', { compilationMode: 'annotation', target: '18' }]],
+    },
+  }),],
   // fix from https://github.com/vitest-dev/vitest/issues/6992#issuecomment-2509408660
   resolve: {
     conditions: ['@tanstack/custom-condition'],
